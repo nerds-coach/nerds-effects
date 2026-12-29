@@ -1,0 +1,3 @@
+run: https://github.com/nerds-coach/nerds-effects/actions/runs/52595643819
+commit: 622784ff3c27fe6d33607de5c9a37a0854040485
+job: publish
